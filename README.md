@@ -22,6 +22,13 @@ a partire da comandi vocali telegrafici in italiano. Riconoscimento vocale **off
 4. Dopo 1-2 minuti l'app è su `https://<utente>.github.io/demiurgo/`
    (HTTPS è obbligatorio per WebXR e microfono)
 
+## 2bis. Provare senza pubblicare (PC e Quest in rete locale)
+Dalla cartella dell'app: `python serve.py`
+- PC: `http://localhost:8000/`
+- Quest (stessa rete Wi-Fi): `https://<IP del PC>:8443/` (lo script stampa l'indirizzo).
+  Il certificato è autofirmato: alla prima apertura "Avanzate" -> "Procedi".
+  Alla prima esecuzione Windows può chiedere di consentire Python nel firewall: consentire per le reti private.
+
 ## 3. Uso
 Nel browser del Quest apri l'indirizzo, poi:
 1. **Attiva voce** (concedi il microfono, attendi il caricamento del modello)
@@ -78,4 +85,5 @@ js/interaction.js   controller Quest e input da PC
 js/voice.js         Vosk offline, push-to-talk
 js/hud.js           pannello informativo
 js/io.js            salvataggio locale, export GLB/JSON
+serve.py            server di prova (HTTP localhost + HTTPS in LAN per il Quest)
 ```
