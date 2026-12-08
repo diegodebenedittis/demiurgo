@@ -1,0 +1,6 @@
+# certificati HTTPS locali (generati da serve.py, non vanno pubblicati)
+certs/
+# modello vocale estratto (si pubblica solo il .tar.gz)
+model/vosk-model-small-it-0.22/
+model/*.zip
+__pycache__/
